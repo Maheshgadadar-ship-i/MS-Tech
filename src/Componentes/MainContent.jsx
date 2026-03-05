@@ -46,7 +46,7 @@ export default function ProductCard({
 
                 <div className="image-continer" id={`image-continer-${id}`}>
                     <img
-                        src={imgError ? fallbackImg : image}
+                        src={image}
                         alt={name}
                         className="product-image"
                         onError={() => setImgError(true)}
