@@ -48,16 +48,16 @@ export default function Footer({ logo }) {
                 <div className="footer-divfirst">
                     <h3>Connect</h3>
                     <div className="social">
-                        <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
+                        <a href="https://x.com/MGadadar54045/with_replies" target="_blank" rel="noopener noreferrer">
                             <span className="social-icon">𝕏</span> Twitter
                         </a>
-                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                        <a href="https://www.instagram.com/pruthviraj_gadadar?igsh=c2YzdjIwbGZ3cjl6" target="_blank" rel="noopener noreferrer">
                             <span className="social-icon">📸</span> Instagram
                         </a>
-                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                        <a href="https://www.linkedin.com/in/mahesh-gadadar-00b4572b2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer">
                             <span className="social-icon">💼</span> LinkedIn
                         </a>
-                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                        <a href="https://github.com/Maheshgadadar-ship-i" target="_blank" rel="noopener noreferrer">
                             <span className="social-icon">🐙</span> GitHub
                         </a>
                     </div>
