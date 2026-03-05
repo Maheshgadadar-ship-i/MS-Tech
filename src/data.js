@@ -333,31 +333,6 @@ const products = [
     brand: "Dyson",
     category: "Appliances",
     description: "Laser dust detection. 240 AW suction. LCD screen. 60 min runtime."
-  },
-  {
-    id: 24,
-    name: "Dyson V15 Detect Absolute Vacuum",
-    price: 62900,
-    originalPrice: 72900,
-    discount: "14% OFF",
-    rating: 4.6,
-    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Small%20Appliances/Vacuum%20Cleaners/Images/300085_0_bgWvKKMs6.png?updatedAt=1760543472791?tr=w-400",
-    isBestseller: false,
-    brand: "Dyson",
-    category: "Appliances",
-    description: "Laser dust detection. 240 AW suction. LCD screen. 60 min runtime."
-  },{
-    id: 24,
-    name: "Dyson V15 Detect Absolute Vacuum",
-    price: 62900,
-    originalPrice: 72900,
-    discount: "14% OFF",
-    rating: 4.6,
-    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Small%20Appliances/Vacuum%20Cleaners/Images/300085_0_bgWvKKMs6.png?updatedAt=1760543472791?tr=w-400",
-    isBestseller: false,
-    brand: "Dyson",
-    category: "Appliances",
-    description: "Laser dust detection. 240 AW suction. LCD screen. 60 min runtime."
   }
 ];
 
